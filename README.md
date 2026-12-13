@@ -1,4 +1,5 @@
 # 🛡️ Linux SOAR Engine
+![Release](https://img.shields.io/badge/release-v1.0.0-brightgreen) ![Python](https://img.shields.io/badge/python-3.8+-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
 Motor de **SOAR (Security Orchestration, Automation and Response)** desenvolvido em Python puro para correlacionar eventos de segurança, conter ataques automaticamente no firewall Linux (`UFW`), gerar evidências forenses em JSON e disparar alertas em tempo real.
 
