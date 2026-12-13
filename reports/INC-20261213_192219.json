@@ -1,0 +1,25 @@
+{
+    "incident_id": "INC-20261213_192219",
+    "generated_at_utc": "2026-12-13T19:22:19.396939+00:00",
+    "timestamp": "2026-12-13T19:22:19.396110+00:00",
+    "severity": "CRITICAL",
+    "title": "Invasão Detectada: Brute Force SSH + Alteração de Arquivo!",
+    "description": "Contenção automatizada executada pelo motor SOAR.",
+    "source_ip": "185.220.101.42",
+    "ssh_evidence": {
+        "ip": "185.220.101.42",
+        "attempts": 25,
+        "user": "root"
+    },
+    "fim_evidence": [
+        {
+            "file": "/etc/passwd",
+            "status": "MODIFIED"
+        }
+    ],
+    "firewall_result": {
+        "status": "simulated",
+        "command": "sudo ufw deny from 185.220.101.42 to any",
+        "message": "[SIMULAÇÃO] IP 185.220.101.42 seria bloqueado no firewall UFW."
+    }
+}

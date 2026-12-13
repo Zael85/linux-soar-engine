@@ -1,0 +1,7 @@
+{
+    "ssh_log_path": "test_ssh.json",
+    "fim_log_path": "test_fim.json",
+    "reports_dir": "reports",
+    "discord_webhook_url": "",
+    "dry_run": true
+}
